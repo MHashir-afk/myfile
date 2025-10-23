@@ -1,0 +1,75 @@
+
+
+/*BASIC BODY STYLING*/
+body{
+    background-color: #cccc76; /*YELLOW BACKGROUND IN */  
+    padding: 10; /*SPACE INSIDE THE CONTAINER*/
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10;/*CENTERS THE PAGE HORIZONTALLY*/
+}
+
+#container{
+
+    width: 80%;
+    background-color: #030ff1; /*LIGHT BLUE BACKGROUND*/
+    /*font-family:"'Courier New', Courier, monospace";*/ 
+    margin: 10px auto;/*CENTERS THE PAGE HORIZONTALLY*/
+    border: 3px solid #fc4fc5; /*ADDS BORDER AROUND */    
+    padding: 100px; /*SPACE INSIDE THE CONTAINER*/
+    box-shadow: 0 0 10px #cdcd48; /*SOFT SHADOW FOR SUM*/
+
+}
+
+#header{
+
+    text-align: center;
+    /*width: 80%;
+    background-color: #030ff1; /*LIGHT BLUE BACKGROUND*/
+    /*font-family:"'Courier New', Courier, monospace";*/ 
+    margin-bottom: 20px auto;/*CENTERS THE PAGE HORIZONTALLY*/
+    border-bottom: 2px solid #77c9d4; /*ADDS BORDER AROUND */    
+    padding-bottom: 10px; /*SPACE INSIDE THE CONTAINER*/
+    /*box-shadow: 0 0 10px #cdcd48; /*SOFT SHADOW FOR SUM*/
+
+}
+/*CLASS ALLOWS REUSABILITY AND ID DOES NOT*/
+
+.subtitle {
+    color: #5c9ea4;
+    font-style: italic;/*PLACES SIDEBAR AND CONTENT SIDE BAR*/
+}
+/*CLASS IS DEFINED BY "." AND ID IS DEFINED BY "#"*/
+
+#main{
+    display: flex;
+}
+.quote{
+    width: 80%;
+    border-radius: 3px solid #fc4fc5; /*ADDS BORDER AROUND */    
+    padding: 100px; /*SPACE INSIDE THE CONTAINER*/
+    font-weight: bold;
+    background-color: #007334;    /*#2c7a7b  DARK TEAL COLOR.*/
+}
+
+#sidebar{
+    width: 80%;
+    border-radius: 3px solid #fc4fc5; /*ADDS BORDER AROUND */    
+    padding: 100px; /*SPACE INSIDE THE CONTAINER*/
+    font-weight: bold;
+    background-color: #007334;    /*#2c7a7b  DARK TEAL COLOR.*/
+}
+#content{
+    width: 70%;
+    margin-left: 5%;
+}
+
+.post{
+    width: 80%;
+    border-radius: 3px solid #fc4fc5; /*ADDS BORDER AROUND */    
+    padding: 100px; /*SPACE INSIDE THE CONTAINER*/
+    font-weight: bold;
+    background-color: #007334;    
+}
+.post h3{
+    color: #2c7a7b;
+}
